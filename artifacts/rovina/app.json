@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Rovina",
+    "slug": "rovina",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "rovina",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#07090D",
+    "ios": {
+      "supportsTablet": false
+    },
+    "android": {
+      "backgroundColor": "#07090D"
+    },
+    "web": {
+      "favicon": "./assets/images/icon.png",
+      "output": "static"
+    },
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}

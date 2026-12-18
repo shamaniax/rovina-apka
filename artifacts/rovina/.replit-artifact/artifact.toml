@@ -1,0 +1,24 @@
+kind = "mobile"
+previewPath = "/"
+title = "Rovina"
+description = "Vysoce kontrastní mobilní vodováha a pamatovač roviny v češtině pro dodávku a obytné auto. Měří náklon ve dvou osách (Pitch a Roll), zobrazuje velký terč s pohyblivou bublinou, hapticky potvrzuje rovinu pod 1.0°, ukládá kalibrovaná místa do AsyncStorage a udržuje displej rozsvícený."
+version = "1.0.0"
+id = "artifacts/rovina"
+router = "expo-domain"
+
+[[services]]
+name = "expo"
+ensurePreviewReachable = "/status"
+paths = [ "/" ]
+localPort = 25412
+
+[services.development]
+run = "pnpm --filter @workspace/rovina run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/rovina", "run", "build" ]
+run = [ "pnpm", "--filter", "@workspace/rovina", "run", "serve" ]
+
+[services.env]
+PORT = "25412"
+BASE_PATH = "/"
